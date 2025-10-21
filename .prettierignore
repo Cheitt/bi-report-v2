@@ -1,0 +1,7 @@
+dist
+node_modules
+coverage
+*.min.js
+.DS_Store
+pnpm-lock.yaml
+
