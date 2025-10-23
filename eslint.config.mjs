@@ -61,19 +61,22 @@ export default [
     rules: {
       // Vue 规则
       'vue/multi-word-component-names': 'off',
-      'vue/no-v-html': 'warn',
-      'vue/require-default-prop': 'warn',
+      'vue/no-v-html': 'off',
+      'vue/require-default-prop': 'off',
       'vue/require-prop-types': 'warn',
       'vue/order-in-components': 'error',
-      'vue/html-indent': ['error', 2],
-      'vue/script-indent': ['error', 2, { baseIndent: 0 }],
+      'vue/html-indent': 'off', // 改为 'off'，交给 Prettier 处理
+      'vue/script-indent': 'off', // 改为 'off'，交给 Prettier 处理
+      'vue/custom-event-name-casing': 'error',
+      'vue/attribute-hyphenation': 'error',
 
       // JavaScript 规则
-      'no-console': 'warn',
+      'no-var': 'error',
+      'no-multiple-empty-lines': 'off',
+      'no-use-before-define': 'off',
       'no-debugger': 'warn',
       'no-unused-vars': ['warn', { argsIgnorePattern: '^_' }],
       'prefer-const': 'error',
-      'no-var': 'error',
     },
   },
   {

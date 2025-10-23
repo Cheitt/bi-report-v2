@@ -9,7 +9,17 @@ import { minify } from 'terser'
 const basePlugins = [
   resolve({ browser: true, extensions: ['.js', '.vue', '.css'] }),
   commonjs(),
-  vue({ css: false, compileTemplate: true }), // vue2 + vue-template-compiler
+  vue({
+    css: false,
+    compileTemplate: true,
+    style: {
+      preprocessOptions: {
+        scss: {
+          // 可以在这里添加 SCSS 全局配置，比如 additionalData
+        },
+      },
+    },
+  }), // vue2 + vue-template-compiler
   css({ output: 'bi-report-v2.css' }),
   babel({ babelHelpers: 'bundled', extensions: ['.js', '.vue'] }),
   replace({ 'process.env.NODE_ENV': JSON.stringify('production'), preventAssignment: true }),
